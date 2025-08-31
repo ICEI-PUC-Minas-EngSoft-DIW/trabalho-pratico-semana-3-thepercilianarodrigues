@@ -8,15 +8,15 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Perciliana Roodrigues
+- Matricula: 904963
+- Proposta de projeto escolhida: Pessoas e Produçoes
+- Breve descrição sobre seu projeto: Esse projeto "Cantinho do Leitor" foi criado com objetivo de ter uma comunidade que conecta pessoas apaixonadas por leitura, e também, trazendo a história de cada autor e suas obras, e notícias de lançamentos em primeira mão. Ainda há ideias para melhoria desse projeto.
 
 
 ## Print do(s) wireframe(s) criado
 
-<<  COLOQUE A IMAGEM AQUI >>
+<< ![alt text](<Esboço Cantinho do Leitor.jpg>) >>
 
 
 ## Print da home-page criada
