@@ -21,4 +21,4 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Print da home-page criada
 
-<<  ![alt text](<Captura de tela 2025-08-31 182518.png>) >>
+<< ![alt text](<Captura de tela 2025-08-31 202747.png>) >>
